@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-001242-9C0D-MottaquiYuenTwinRunTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5f48d1ec84a8ad59c1996585a5135991e64c19398dfe1c1ad78ca24c9f2939ec",
+      "source": {
+        "revision": "c357b1b0cd698fb1cf79f479c32b687330e18766",
+        "path": "README.md",
+        "sha256": "0daca429934bde93c4c9cc8150271bd23eefecd69923c9a06dc9f440db0f8359",
+        "authors": [
+          "Mottaqui Karim",
+          "Jason Yuen"
+        ],
+        "locator": "Mottaqui Karim, OEIS A401114, revision seven, lines two through six, the initial entries and membership rule.",
+        "prior_credit": "Mottaqui Karim listed the first twenty terms in the second revision of A401114. Jason Yuen added the last five in the fourth revision. The membership test uses Zak Seidov’s A179502."
+      },
+      "reading": {
+        "en": {
+          "statement": "A semiprime is a product of two primes, which may be equal. Let $T$ consist of all positive integers $r$ such that for each $t\\in\\{r,r+2\\}$ the three numbers $t^2,t^2+1,t^2+2$ are all semiprimes.\n\nThe first twenty five elements of $T$ in increasing order are\n\n$661949, 6142949, 8359919$  \n$23304959, 68412959, 100319039$  \n$118243259, 123338879, 149016059$  \n$204394049, 256223249, 267444179$  \n$272942279, 275106779, 300327749$  \n$309117959, 315279719, 324789929$  \n$332415269, 383760899, 433317419$  \n$461601989, 484760429, 521416169$  \n$536428169$",
+          "title": "The first twin prime pairs whose squares each start a run of three semiprimes",
+          "value": "The table specifies an exact finite range in which both membership and absence of omissions can be checked."
+        },
+        "zh": {
+          "statement": "半素数是两个素数的乘积，两个素数可以相同。设 $T$ 是满足下述条件的所有正整数 $r$ 组成的集合。对 $t\\in\\{r,r+2\\}$ 中的每个数，$t^2,t^2+1,t^2+2$ 都是半素数。\n\n集合 $T$ 从小到大的前二十五项为\n\n$661949, 6142949, 8359919$  \n$23304959, 68412959, 100319039$  \n$118243259, 123338879, 149016059$  \n$204394049, 256223249, 267444179$  \n$272942279, 275106779, 300327749$  \n$309117959, 315279719, 324789929$  \n$332415269, 383760899, 433317419$  \n$461601989, 484760429, 521416169$  \n$536428169$",
+          "title": "平方后各自引出三个连续半素数的前二十五对孪生素数",
+          "value": "这张表给出了一个确定的有限范围，既要核对每一项，也要排除遗漏。"
+        }
+      }
+    }
+  }
 }
