@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The values zero and one cannot be products of two primes, while prime squares are admitted.",
+      "clause": "semiprime",
+      "conclusion": "The equality witnesses an exact product of two primes with multiplicity.",
+      "definitions": "The product is exact and the factors need not differ, matching A001358.",
+      "dependencies": "Mathlib supplies Nat.Prime, natural multiplication and equality. No separate factoring assertion is assumed.",
+      "hypotheses": "Both factors must satisfy Nat.Prime, so neither may be zero or one.",
+      "nonvacuity": "The natural input four satisfies the definition with two factors both equal to two.",
+      "quantifiers": "For each natural input the two prime factors are existentially quantified.",
+      "scope_and_credit": "The convention is the first comment of the pinned A001358 entry by N. J. A. Sloane and R. K. Guy.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The squares zero and one fail the prime-product requirement, regardless of their successors.",
+      "clause": "square",
+      "conclusion": "The first conjunct requires semiprimality of the square itself.",
+      "definitions": "Natural exponent two computes the square of t, which is the run’s starting value.",
+      "dependencies": "The definition uses natural exponentiation and the preceding existential semiprime predicate.",
+      "hypotheses": "The square condition uses the same t as the two successor conditions.",
+      "nonvacuity": "At the source example t equal to 661949, the two prime factors of the square both equal t.",
+      "quantifiers": "For each natural base t tested, the first value of its run is tested for semiprimality.",
+      "scope_and_credit": "The first comment of A401114 names the square. It uses Seidov’s A179502 convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A base can give a semiprime square without a run, as two gives the prime successor five.",
+      "clause": "run",
+      "conclusion": "The conjunction gives an adjacent triple of semiprimes with the square at its start.",
+      "definitions": "The three inputs are the square and the square plus one and plus two, all in the natural numbers.",
+      "dependencies": "The definition combines three instances of mkSemiprime and standard natural addition.",
+      "hypotheses": "All three tests must hold simultaneously for one and the same base.",
+      "nonvacuity": "The worked example verifies a complete triple for 661949 and another for 661951.",
+      "quantifiers": "One conjunction is asserted for each base at which the run predicate is used.",
+      "scope_and_credit": "The range of three comes from A179502 and the first comment of Karim’s A401114.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero fails positivity and the square test. No upper bound is built into mkTwins.",
+      "clause": "paired",
+      "conclusion": "The conjunction expresses exactly the membership rule and introduces no free second base.",
+      "definitions": "mkTwins means positive r and two mkRun calls at exactly the required bases.",
+      "dependencies": "The two uses of the run predicate share the same semiprime definition and arithmetic.",
+      "hypotheses": "Both runs are required and the smaller base must be positive.",
+      "nonvacuity": "The two bases 661949 and 661951 satisfy the rule by the verified original example.",
+      "quantifiers": "Each natural r is tested jointly at r and its fixed translate by two.",
+      "scope_and_credit": "Karim’s A401114 name and first comment impose distance two. Seidov supplies the individual runs.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For positive r the base r plus two is positive and strictly larger than r.",
+      "clause": "second",
+      "conclusion": "The second conjunct recovers semiprimality of all three terms attached to the translated base.",
+      "definitions": "Applying mkRun to r plus two starts the second triple at the square of r plus two.",
+      "dependencies": "The argument of mkRun is computed by natural addition on the same r as the first base.",
+      "hypotheses": "The second triple is required in addition to the run at r with no relaxed condition.",
+      "nonvacuity": "The translated base 661951 in the original example gives three explicit semiprime values.",
+      "quantifiers": "For every tested r there is a required run at the uniquely determined base r plus two.",
+      "scope_and_credit": "The first A401114 comment explicitly specifies the square of r plus two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The respective segment endpoints 661949 and 100319039 are present exactly once.",
+      "clause": "first",
+      "conclusion": "The formal list includes exactly the values from the source data segment %S in the original order.",
+      "definitions": "The %S source data translate in order to natural constants from 661949 through 100319039.",
+      "dependencies": "Lean list membership uses the concrete natural list. The independent census verifies the required mathematical test.",
+      "hypotheses": "All constants in this segment lie within the inclusive cutoff and use the same two-run test.",
+      "nonvacuity": "Each value was independently found in the full residue-class census and compared to the printed table.",
+      "quantifiers": "The outer universal membership equivalence includes the listed constants at positions 1 through 6.",
+      "scope_and_credit": "Revision two supplies terms one through twenty and revision four adds the final five. See the OEIS revision history.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The respective segment endpoints 118243259 and 267444179 are present exactly once.",
+      "clause": "middle",
+      "conclusion": "The formal list includes exactly the values from the source data segment %T in the original order.",
+      "definitions": "The %T source data translate in order to natural constants from 118243259 through 267444179.",
+      "dependencies": "Lean list membership uses the concrete natural list. The independent census verifies the required mathematical test.",
+      "hypotheses": "All constants in this segment lie within the inclusive cutoff and use the same two-run test.",
+      "nonvacuity": "Each value was independently found in the full residue-class census and compared to the printed table.",
+      "quantifiers": "The outer universal membership equivalence includes the listed constants at positions 7 through 13.",
+      "scope_and_credit": "Revision two supplies terms one through twenty and revision four adds the final five. See the OEIS revision history.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The respective segment endpoints 272942279 and 536428169 are present exactly once.",
+      "clause": "last",
+      "conclusion": "The formal list includes exactly the values from the source data segment %U in the original order.",
+      "definitions": "The %U source data translate in order to natural constants from 272942279 through 536428169.",
+      "dependencies": "Lean list membership uses the concrete natural list. The independent census verifies the required mathematical test.",
+      "hypotheses": "All constants in this segment lie within the inclusive cutoff and use the same two-run test.",
+      "nonvacuity": "Each value was independently found in the full residue-class census and compared to the printed table.",
+      "quantifiers": "The outer universal membership equivalence includes the listed constants at positions 14 through 25.",
+      "scope_and_credit": "Revision two supplies terms one through twenty and revision four adds the final five. See the OEIS revision history.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero is excluded by membership, and the last printed value 536428169 is included and independently checked.",
+      "clause": "extent",
+      "conclusion": "Both directions establish classification through the last printed value and exclude omitted smaller terms.",
+      "definitions": "Membership in the concrete list is compared with the two-run predicate by a biconditional.",
+      "dependencies": "The scan used the congruence restriction and exact primality tests on both bases and the four integral quotients.",
+      "hypotheses": "The only size restriction in the finite classification is the inclusive numerical cutoff.",
+      "nonvacuity": "The exhaustive census found twenty-five hits including the first and last listed values.",
+      "quantifiers": "Quantifies every natural r at or below 536428169, including candidates absent from the list.",
+      "scope_and_credit": "The finite extent is the final value on revision seven’s data lines, with the same Karim and Yuen credit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e0f568780bfb9d1e2167f2f17abcd6a34ad174c21407be385b83642a8cd7bbe2",
+  "repository": "lean4human/L4H-20261226-001242-9C0D-MottaquiYuenTwinRunTable",
+  "reviewer_operation": "site-review-y5fVnlwNrAt9eINHrEkrN3Z2aiydT_0zOCZgbPR8OaQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen scope is the exact finite classification through the last printed value. The nine clauses cover the factor convention, both runs, all three printed data lines and both directions of membership through that cutoff.",
+  "source_digest": "0daca429934bde93c4c9cc8150271bd23eefecd69923c9a06dc9f440db0f8359",
+  "target_id": "proposition"
+}
