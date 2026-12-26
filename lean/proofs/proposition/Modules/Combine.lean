@@ -37,7 +37,7 @@ lemma listed_free : Free listed := by
   exact (show 30*i+29 = r by rw [← e];exact a _ g).symm ▸ g
 
 theorem conclude {a : ℕ} (ok : Free a)
-    (check : (a &&& span 17880939) = span 17880939) : wishpool_target_prop := by
+    (check : (a &&& span 17880939) = span 17880939) : ∀ r : ℕ, r ≤ 536428169 → (mkTwins r ↔ r ∈ mkValues) := by
   intro r b
   refine ⟨?_,Table.positive r⟩
   intro h

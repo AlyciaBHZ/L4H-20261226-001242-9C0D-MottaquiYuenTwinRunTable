@@ -9,7 +9,7 @@ lemma stitch {b w v : ℕ} (l : Range b w) (r : Range (b+w) v) : Range b (w+v) :
   rw [eq] at z
   exact z g
 
-lemma finish (a : Range 0 17880939) : wishpool_target_prop := by
+lemma finish (a : Range 0 17880939) : ∀ r : ℕ, r ≤ 536428169 → (mkTwins r ↔ r ∈ mkValues) := by
   intro r l
   refine ⟨?_,Table.positive r⟩
   intro h
