@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "5f48d1ec84a8ad59c1996585a5135991e64c19398dfe1c1ad78ca24c9f2939ec",
-      "source": {
-        "revision": "c357b1b0cd698fb1cf79f479c32b687330e18766",
-        "path": "README.md",
-        "sha256": "0daca429934bde93c4c9cc8150271bd23eefecd69923c9a06dc9f440db0f8359",
-        "authors": [
-          "Mottaqui Karim",
-          "Jason Yuen"
-        ],
-        "locator": "Mottaqui Karim, OEIS A401114, revision seven, lines two through six, the initial entries and membership rule.",
-        "prior_credit": "Mottaqui Karim listed the first twenty terms in the second revision of A401114. Jason Yuen added the last five in the fourth revision. The membership test uses Zak Seidov’s A179502."
-      },
       "reading": {
         "en": {
           "statement": "A semiprime is a product of two primes, which may be equal. Let $T$ consist of all positive integers $r$ such that for each $t\\in\\{r,r+2\\}$ the three numbers $t^2,t^2+1,t^2+2$ are all semiprimes.\n\nThe first twenty five elements of $T$ in increasing order are\n\n$661949, 6142949, 8359919$  \n$23304959, 68412959, 100319039$  \n$118243259, 123338879, 149016059$  \n$204394049, 256223249, 267444179$  \n$272942279, 275106779, 300327749$  \n$309117959, 315279719, 324789929$  \n$332415269, 383760899, 433317419$  \n$461601989, 484760429, 521416169$  \n$536428169$",
@@ -36,7 +23,44 @@
           "title": "平方后各自引出三个连续半素数的前二十五对孪生素数",
           "value": "这张表给出了一个确定的有限范围，既要核对每一项，也要排除遗漏。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The cutoff is inclusive. Zero fails positivity. The printed numbers are strictly increasing and include the last endpoint.",
+        "correspondence": {
+          "conclusion": "At every base through the last entry, membership agrees exactly with membership in the printed list.",
+          "correspondence": "The single run test starts at the square of its input. Applying it at the smaller base and again at the base larger by two gives precisely the two occurrences required in the source.",
+          "definitions": "Positive integer bases, natural prime factors with repetition allowed, and a triple of consecutive integers at each square.",
+          "hypotheses": "Equivalently, the list includes all and only the members up to and including $536428169$. Each pair is indexed by its smaller member.",
+          "reviewer": "site-review-y5fVnlwNrAt9eINHrEkrN3Z2aiydT_0zOCZgbPR8OaQ",
+          "scope": "The cutoff is inclusive. Zero fails positivity. The printed numbers are strictly increasing and include the last endpoint.",
+          "source_statement": "A semiprime is a product of two primes, which may be equal. Let $T$ consist of all positive integers $r$ such that for each $t\\in\\{r,r+2\\}$ the three numbers $t^2,t^2+1,t^2+2$ are all semiprimes.\n\nThe first twenty five elements of $T$ in increasing order are\n\n$661949, 6142949, 8359919$  \n$23304959, 68412959, 100319039$  \n$118243259, 123338879, 149016059$  \n$204394049, 256223249, 267444179$  \n$272942279, 275106779, 300327749$  \n$309117959, 315279719, 324789929$  \n$332415269, 383760899, 433317419$  \n$461601989, 484760429, 521416169$  \n$536428169$"
+        },
+        "dependencies": "Natural numbers, primality, multiplication, powers, order, divisibility, remainder and finite lists.",
+        "domains": "Positive integer bases, natural prime factors with repetition allowed, and a triple of consecutive integers at each square.",
+        "evidence": {
+          "audit_sha256": "57b741c79ae873983394a87fe095ea573a9af39530d64ef0270480d0231c67f8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e0f568780bfb9d1e2167f2f17abcd6a34ad174c21407be385b83642a8cd7bbe2"
+        },
+        "nonvacuity": "The worked example on line ten is a member of the set. Each numerical equality and prime in it was checked.",
+        "preparer": "site-publication-c357b1b0cd698fb1cf79f479c32b687330e18766",
+        "reviewer": "site-review-y5fVnlwNrAt9eINHrEkrN3Z2aiydT_0zOCZgbPR8OaQ",
+        "source_sha256": "0daca429934bde93c4c9cc8150271bd23eefecd69923c9a06dc9f440db0f8359",
+        "target_digest": "5f48d1ec84a8ad59c1996585a5135991e64c19398dfe1c1ad78ca24c9f2939ec"
+      },
+      "source": {
+        "authors": [
+          "Mottaqui Karim",
+          "Jason Yuen"
+        ],
+        "locator": "Mottaqui Karim, OEIS A401114, revision seven, lines two through six, the initial entries and membership rule.",
+        "path": "README.md",
+        "prior_credit": "Mottaqui Karim listed the first twenty terms in the second revision of A401114. Jason Yuen added the last five in the fourth revision. The membership test uses Zak Seidov’s A179502.",
+        "revision": "c357b1b0cd698fb1cf79f479c32b687330e18766",
+        "sha256": "0daca429934bde93c4c9cc8150271bd23eefecd69923c9a06dc9f440db0f8359"
+      },
+      "state": "ready",
+      "target_digest": "5f48d1ec84a8ad59c1996585a5135991e64c19398dfe1c1ad78ca24c9f2939ec"
     }
   }
 }
